@@ -22,7 +22,7 @@ python PZL_preprocessing.py <raw_sinogram_folder> <output_sinogram_folder_for_PZ
 
 # Step 2: Run the denoising network
 python PZL.py <sinogram_folder_for_PZL> <output_results_folder>
-
+```
 ### 2. Running Compared Methods
 You can run the baseline methods using the following commands:
 
@@ -32,6 +32,7 @@ python N2F.py <raw_sinogram_folder> <output_results_folder>
 python ZSN2N.py <raw_sinogram_folder> <output_results_folder>
 
 python noise2noise_clean.py <raw_sinogram_folder> <reference_sinogram_folder> <output_results_folder>
+```
 
 ### Reconstruction
 The sinogram can be reconstructed by any reconstruction methods using the parameters in PZL_preprocessing.py.
